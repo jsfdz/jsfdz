@@ -41,6 +41,7 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![SvelteKit](https://img.shields.io/badge/-SvelteKit-black?style=flat-square&logo=svelte)
 <br>
 ![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat-square&logo=react)
+![Expo](https://img.shields.io/badge/-expo-black?style=flat-square&logo=expo)
 ![Ionic](https://img.shields.io/badge/-Ionic-black?style=flat-square&logo=ionic)
 <br>
 ![Bulma](https://img.shields.io/badge/-Bulma-black?style=flat-square&logo=bulma)
@@ -55,6 +56,7 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=Node.js)
 ![Express.js](https://img.shields.io/badge/-Express-black?style=flat-square&logo=express)
 ![Nest.js](https://img.shields.io/badge/-Nest.js-black?style=flat-square&logo=nestjs&logoColor=ea2865)
+![Hono](https://img.shields.io/badge/-hono-black?style=flat-square&logo=hono)
 <br>
 ![PHP](https://img.shields.io/badge/-PHP-black?style=flat-square&logo=php)
 ![Laravel](https://img.shields.io/badge/-Laravel-black?style=flat-square&logo=laravel)
@@ -136,7 +138,8 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![GitHub Copilot](https://img.shields.io/badge/-Copilot-black?style=flat-square&logo=github-copilot)
 ![Google Gemini](https://img.shields.io/badge/-Gemini-black?style=flat-square&logo=google-gemini)
 ![Meta Llama](https://img.shields.io/badge/-Llama-black?style=flat-square&logo=meta&logoColor=0882f7)
-![Anthropic Cloude](https://img.shields.io/badge/-Cloude-black?style=flat-square&logo=anthropic&logoColor=d29e79)
+![Cloude Code](https://img.shields.io/badge/-Claude%20Code-black?style=flat-square&logo=claudecode)
+![Codex](https://img.shields.io/badge/-Codex-black?style=flat-square&logo=openai)
 </p>
 
 ### Design & Productivity
