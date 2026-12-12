@@ -46,7 +46,7 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![TailwindCSS](https://img.shields.io/badge/-Tailwind-black?style=flat-square&logo=tailwindcss)
 </p>
 
-### Backend
+### Mobile
 <p>
 
 ![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat-square&logo=react)
