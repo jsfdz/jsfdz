@@ -40,14 +40,18 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![React Router](https://img.shields.io/badge/-React%20Router-black?style=flat-square&logo=react-router)
 ![SvelteKit](https://img.shields.io/badge/-SvelteKit-black?style=flat-square&logo=svelte)
 <br>
-![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat-square&logo=react)
-![Expo](https://img.shields.io/badge/-expo-black?style=flat-square&logo=expo)
-![Ionic](https://img.shields.io/badge/-Ionic-black?style=flat-square&logo=ionic)
-<br>
 ![Bulma](https://img.shields.io/badge/-Bulma-black?style=flat-square&logo=bulma)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-black?style=flat-square&logo=bootstrap)
 ![Sass](https://img.shields.io/badge/-Sass-black?style=flat-square&logo=sass)
-![Tailwind](https://img.shields.io/badge/-Tailwind-black?style=flat-square&logo=tailwindcss)
+![TailwindCSS](https://img.shields.io/badge/-Tailwind-black?style=flat-square&logo=tailwindcss)
+</p>
+
+### Backend
+<p>
+
+![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat-square&logo=react)
+![Expo](https://img.shields.io/badge/-Expo-black?style=flat-square&logo=expo)
+![Ionic](https://img.shields.io/badge/-Ionic-black?style=flat-square&logo=ionic)
 </p>
 
 ### Backend
@@ -56,12 +60,12 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=Node.js)
 ![Express.js](https://img.shields.io/badge/-Express-black?style=flat-square&logo=express)
 ![Nest.js](https://img.shields.io/badge/-Nest.js-black?style=flat-square&logo=nestjs&logoColor=ea2865)
-![Hono](https://img.shields.io/badge/-hono-black?style=flat-square&logo=hono)
+![Bun](https://img.shields.io/badge/-Bun-black?style=flat-square&logo=bun&logoColor=f4e8d8)
+![Hono](https://img.shields.io/badge/-Hono-black?style=flat-square&logo=hono)
 <br>
 ![PHP](https://img.shields.io/badge/-PHP-black?style=flat-square&logo=php)
 ![Laravel](https://img.shields.io/badge/-Laravel-black?style=flat-square&logo=laravel)
 <br>
-![JsonWebToken](https://img.shields.io/badge/-JsonWebToken-black?style=flat-square&logo=jsonwebtokens)
 ![Socket.io](https://img.shields.io/badge/-Socket-black?style=flat-square&logo=socket.io)
 ![Resend](https://img.shields.io/badge/-Resend-black?style=flat-square&logo=resend)
 </p>
@@ -84,7 +88,10 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ### DevOps & Cloud
 <p>
 
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-black?style=flat-square&logo=github-actions)
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
+![Nginx](https://img.shields.io/badge/-Nginx-black?style=flat-square&logo=nginx&logoColor=009639)
+<br>
 ![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=amazonaws)
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-black?style=flat-square&logo=google-cloud)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-black?style=flat-square&logo=cloudflare)
@@ -108,7 +115,6 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![ESLint](https://img.shields.io/badge/-ESLint-black?style=flat-square&logo=eslint&logoColor=482ebd)
 ![NPM](https://img.shields.io/badge/-npm-black?style=flat-square&logo=npm&logoColor=c12127)
 ![PNPM](https://img.shields.io/badge/-pnpm-black?style=flat-square&logo=pnpm)
-![Bun](https://img.shields.io/badge/-bun-black?style=flat-square&logo=bun&logoColor=f4e8d8)
 <br>
 ![Cursor](https://img.shields.io/badge/-Cursor-black?style=flat-square&logo=cursor)
 ![Postman](https://img.shields.io/badge/-Postman-black?style=flat-square&logo=postman)
@@ -116,18 +122,18 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![DBeaver](https://img.shields.io/badge/-DBeaver-black?style=flat-square&logo=dbeaver&logoColor=846d5e)
 </p>
 
-### Testing & CI/CD
+### Testing
 <p>
 
 ![Jest](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest&logoColor=C81E73)
-![Supertest](https://img.shields.io/badge/-Supertest-black?style=flat-square&logo=supertes)
+![Supertest](https://img.shields.io/badge/-Supertest-black?style=flat-square&logo=testing-library)
 ![Vitest](https://img.shields.io/badge/-Vitest-black?style=flat-square&logo=vitest)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-black?style=flat-square&logo=github-actions)
 </p>
 
 ### Auth & Services
 <p>
 
+![JsonWebToken](https://img.shields.io/badge/-JsonWebToken-black?style=flat-square&logo=jsonwebtokens)
 ![Clerk](https://img.shields.io/badge/-Clerk-black?style=flat-square&logo=clerk)
 ![Better Auth](https://img.shields.io/badge/-Better%20Auth-black?style=flat-square&logo=better-auth)
 </p>
@@ -138,7 +144,7 @@ If you like what I do, feel free to buy me a coffee or tea 👉👈
 ![GitHub Copilot](https://img.shields.io/badge/-Copilot-black?style=flat-square&logo=github-copilot)
 ![Google Gemini](https://img.shields.io/badge/-Gemini-black?style=flat-square&logo=google-gemini)
 ![Meta Llama](https://img.shields.io/badge/-Llama-black?style=flat-square&logo=meta&logoColor=0882f7)
-![Cloude Code](https://img.shields.io/badge/-Claude%20Code-black?style=flat-square&logo=claudecode)
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-black?style=flat-square&logo=claudecode)
 ![Codex](https://img.shields.io/badge/-Codex-black?style=flat-square&logo=openai)
 </p>
 
